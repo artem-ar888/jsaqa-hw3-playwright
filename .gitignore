@@ -1,0 +1,24 @@
+.vscode/*
+
+node_modules/
+package-lock.json
+
+*.log
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-error.log*
+
+coverage/
+dist/
+build/
+screenshots/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+user.js*
